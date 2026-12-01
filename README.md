@@ -1,36 +1,27 @@
-# 🦁 Landing Page — Consultoria e Declaração de Imposto de Renda (IRPF & MEI)
+# 🦁 Caroline Rocha | Consultoria e Declaração de Imposto de Renda (IRPF & MEI)
 
-Página web moderna e responsiva desenvolvida para apresentação de serviços de **declaração de Imposto de Renda Pessoa Física (IRPF) e MEI**, com foco em atendimento personalizado, triagem rápida e conversão direta de clientes via WhatsApp.
+Bem-vindo(a)! Este espaço apresenta o meu trabalho especializado na elaboração, revisão e entrega da declaração do **Imposto de Renda Pessoa Física (IRPF)** e atendimento tributário para **Microempreendedores Individuais (MEI)**.
 
----
-
-## 🎨 Identidade Visual e Diferenciais
-
-* **Paleta de Cores Exclusiva:** Combinação moderna de **preto profundo (`#0d0d0f`)**, **cinza grafite (`#18181c`)** e **rosa escuro/magenta (`#c2185b`)**, destacando-se do visual tradicional da contabilidade.
-* **Menu Lateral Retrátil:** Navegação por âncoras suaves (`Início`, `Tipos de IR e Triagem`, `Como Funciona` e `Contato`), com abertura e fechamento interativos.
-* **Carrossel Automático:** Apresentação dinâmica das modalidades de atendimento (**IR Simples**, **IR Moderado**, **IR Complexa & MEI**) e do processo de **Triagem Rápida**, com troca automática a cada 4,5 segundos e pausa ao passar o mouse.
-* **Conversão Direta no WhatsApp:** Formulário inicial que captura os dados básicos do contribuinte e gera automaticamente uma mensagem formatada para envio no WhatsApp.
+Meu objetivo é transformar uma obrigação fiscal muitas vezes complexa em um processo **simples, transparente e 100% seguro**, evitando riscos de malha fina e garantindo o melhor aproveitamento legal das suas deduções.
 
 ---
 
-## 📁 Estrutura de Arquivos
+## 💼 Como funciona o meu atendimento
 
-```text
-├── index.html   # Estrutura semântica da landing page
-├── style.css    # Estilização, responsividade e tema escuro com rosa magenta
-├── script.js    # Lógica do menu retrátil, carrossel automático e integração WhatsApp
-└── README.md    # Documentação e apresentação do projeto
-```
+Cada contribuinte possui uma realidade financeira diferente. Por isso, estruturo meu serviço em **três modalidades** de atendimento, definidas a partir de uma **triagem rápida e personalizada**:
+
+* **🔹 IR Simples:** Indicado para assalariados, aposentados e pensionistas com rendimentos únicos e sem movimentações patrimoniais complexas. Entrega ágil, conferência de informes e zero burocracia.
+* **🔹 IR Moderado:** Voltado para quem precisa incluir dependentes, organizar recibos médicos, despesas com educação regular, previdência privada (PGBL) e atualização de bens. Análise nota a nota para maximizar sua restituição ou reduzir o imposto a pagar.
+* **🔹 IR Complexa & MEI:** Atendimento especializado para Microempreendedores Individuais (separação de parcela isenta e tributável), profissionais autônomos (Livro Caixa), compra e venda de imóveis, investimentos, Bolsa de Valores, criptoativos e rendimentos no exterior.
 
 ---
 
-## 🚀 Como Publicar no GitHub Pages
+## 🛡️ Diferenciais do meu trabalho
 
-1. Crie um repositório público no GitHub (ex.: `imposto-de-renda`).
-2. Faça o upload dos arquivos `index.html`, `style.css`, `script.js` e `README.md` na raiz do repositório.
-3. Acesse a aba **Settings** > **Pages**.
-4. Em **Build and deployment** (Branch), selecione `main` e a pasta `/root`, depois clique em **Save**.
-5. Em poucos minutos, o site estará disponível no endereço `https://seu-usuario.github.io/imposto-de-renda/`.
+* **Triagem Ágil e Sob Medida:** Você responde a um questionário rápido e recebe um orçamento justo e exato para o seu perfil, junto com o checklist personalizado de documentos.
+* **Comparativo Tributário:** Simulação simultânea entre o modelo *Simplificado* e o modelo *Completo (Deduções Legais)* para garantir a opção mais vantajosa para o seu bolso.
+* **Segurança Contra Malha Fina:** Conferência rigorosa de cruzamentos de dados, saldos bancários e comprovantes antes da transmissão à Receita Federal.
+* **Atendimento Humanizado:** Suporte direto do início ao fim do processo, tirando todas as suas dúvidas de forma clara e sem termos complicados.
 
 ---
 
